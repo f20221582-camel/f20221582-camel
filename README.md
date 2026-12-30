@@ -17,7 +17,7 @@ I fix bugs in scientific Python libraries. Each pull request has tests and says 
 | Project | What I fixed | Status |
 |---|---|---|
 | [lcapy](https://github.com/mph-/lcapy/pulls?q=is%3Apr+author%3Af20221582-camel) (circuit analysis) | Wrong inverse Laplace transforms for repeated poles, eigenvalue order, two-port formulas, T to pi conversion | 4 merged |
-| [scikit-rf](https://github.com/scikit-rf/scikit-rf/pulls?q=is%3Apr+author%3Af20221582-camel) (RF engineering) | Numerical accuracy in calibration, clearer argument names | 2 in review |
+| [scikit-rf](https://github.com/scikit-rf/scikit-rf/pulls?q=is%3Apr+author%3Af20221582-camel) (RF engineering) | Numerical accuracy in calibration, clearer argument names, zooming in on a time range | 2 merged, 1 in review |
 | [PyRTL](https://github.com/UCSBarchlab/PyRTL/pull/522) (hardware design) | Active-low reset in the generated Verilog | 1 in review |
 
 #### Start here
@@ -28,7 +28,7 @@ I fix bugs in scientific Python libraries. Each pull request has tests and says 
 | [Decentralised Federated Learning](https://github.com/f20221582-camel/DFL-Project) | AI / edge | Peer-to-peer training on two NVIDIA Jetson Orin Nano boards; 4 CNNs benchmarked for accuracy, sync time and bandwidth (about 89% peak accuracy). |
 | [Jane Street ASIC Puzzle 2026](https://github.com/f20221582-camel/Jane-Street-ASIC-Puzzle-2026) | Automation / verification | Pure-Python tool that turned a stripped chip layout (GDSII) back into a circuit, then proved the answer with SAT-based model checking. |
 | [SignalHunt](https://github.com/AaditS04/signalhunt) | AI agents | Two-person hackathon project: a Python agent that finds freight customers and checks every fact against its source. I built the matching, buyer-trust and reply-check parts. |
-| [Lead-to-Revenue SQL](https://github.com/f20221582-camel/OlistLeadToRevenue) | Data | Funnel analysis of 8,000 sales leads in DuckDB, data checks first. |
+| [Lead-to-Revenue SQL](https://github.com/f20221582-camel/OlistLeadToRevenue) | Data | Funnel analysis of 8,000 sales leads in DuckDB, data checks first. [Live dashboard](https://f20221582-camel.github.io/OlistLeadToRevenue/dashboard.html) |
 | [Multicycle RISC-V CPU](https://github.com/f20221582-camel/RISCV-Multicycle-CPU) | Hardware | Microcoded RV32I CPU in Verilog, checked with testbenches and waveforms. |
 | [GFET Nanobiosensor (TCAD)](https://github.com/f20221582-camel/GFET-Nanobiosensors) | Device simulation | 3D Sentaurus device model, and why it did not show ambipolar conduction. |
 
